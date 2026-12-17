@@ -6259,38 +6259,41 @@ a.site-btn.site-cv-open {
   box-shadow: 0 24px 50px -34px rgba(20, 16, 31, 0.7);
   background: #fff;
 }
-@media (min-width: 1024px) {
-  :root {
-    --file-pad-x: 56px;
-  }
-  .file-card {
-    max-width: 1360px;
-  }
-  .file-card[data-width=phone] {
-    max-width: 390px;
-  }
+:root {
+  --file-pad-x: clamp(24px, 4vw, 80px);
 }
-@media (min-width: 768px) and (max-width: 1023px) {
-  .site-hero--cine .site-name {
-    font-size: clamp(44px, 7.6vw, 78px);
+.file-card {
+  max-width: none;
+}
+.file-card[data-width=phone] {
+  max-width: 390px;
+}
+@media (min-width: 768px) {
+  .site-band {
+    padding: 64px var(--file-pad-x);
+  }
+  .site-band--hero {
+    padding-top: 56px;
+    padding-bottom: 68px;
   }
 }
 @media (min-width: 1024px) {
   .site-hero--cine {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.55fr);
-    column-gap: 56px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.5fr);
+    column-gap: clamp(32px, 4vw, 80px);
     row-gap: 30px;
     align-items: start;
     align-content: center;
-    padding: 66px clamp(40px, 5vw, 72px) 66px;
-    min-height: 640px;
+    padding: clamp(48px, 5vw, 84px) clamp(20px, 4vw, 80px);
+    min-height: clamp(560px, 66vh, 780px);
   }
   .site-hero--cine > .site-hero__text {
     grid-column: 1;
     grid-row: 1;
+    min-width: 0;
   }
   .site-hero--cine .site-name {
-    font-size: clamp(46px, 4.5vw, 72px);
+    font-size: clamp(44px, 4.4vw, 88px);
     line-height: 1.08;
     letter-spacing: -0.03em;
     text-wrap: balance;
@@ -6306,15 +6309,18 @@ a.site-btn.site-cv-open {
     grid-row: 1;
     justify-self: end;
     align-self: start;
-    margin-top: 6px;
-    width: 96px;
-    height: 96px;
+    flex: none;
+    width: clamp(64px, 5.6vw, 104px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin-top: 4px;
   }
   .site-hero--cine .site-tags {
     grid-column: 1 / -1;
     grid-row: 2;
     justify-content: flex-start;
-    gap: 10px;
+    gap: clamp(8px, 1vw, 16px);
   }
   .site-hero--cine .site-lede {
     margin-top: 26px;
@@ -6332,6 +6338,33 @@ a.site-btn.site-cv-open {
   .site-hero--cine .site-tag {
     padding: 9px 15px;
     font-size: 12.5px;
+  }
+}
+.site-band--cine {
+  overflow: hidden;
+}
+.site-hero__side,
+.site-hero--cine {
+  overflow: visible;
+}
+.file-ground {
+  padding: 0;
+  background: #14101f;
+}
+.file-card {
+  border-radius: 0;
+  box-shadow: none;
+}
+@media (min-width: 768px) {
+  .site-band:first-of-type {
+    border-radius: 0;
+  }
+  .site-band:last-of-type {
+    border-radius: 0;
+  }
+  .file-ground .file-card {
+    border-radius: 0;
+    box-shadow: none;
   }
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
