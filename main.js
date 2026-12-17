@@ -12730,9 +12730,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var copy = {
     en: {
       langLabel: "Language",
-      nameFirst: "Abdelrahman",
+      nameFirst: "Eng. Abdelrahman",
       nameLast: "Mohamed",
-      fullName: "Abdelrahman Mohamed",
+      fullName: "Eng. Abdelrahman Mohamed",
       fact: "AI content creator \xB7 Alexandria, Egypt",
       intro: "I make AI-generated ads and short-form video, and I run my own animated YouTube channel.",
       contact: "Contact",
@@ -12780,9 +12780,9 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     },
     ar: {
       langLabel: "\u0627\u0644\u0644\u063A\u0629",
-      nameFirst: "\u0639\u0628\u062F \u0627\u0644\u0631\u062D\u0645\u0646",
+      nameFirst: "\u0645\u0647\u0646\u062F\u0633 \u0639\u0628\u062F \u0627\u0644\u0631\u062D\u0645\u0646",
       nameLast: "\u0645\u062D\u0645\u062F",
-      fullName: "\u0639\u0628\u062F \u0627\u0644\u0631\u062D\u0645\u0646 \u0645\u062D\u0645\u062F",
+      fullName: "\u0645\u0647\u0646\u062F\u0633 \u0639\u0628\u062F \u0627\u0644\u0631\u062D\u0645\u0646 \u0645\u062D\u0645\u062F",
       fact: "\u0635\u0627\u0646\u0639 \u0645\u062D\u062A\u0648\u0649 \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A \xB7 \u0627\u0644\u0625\u0633\u0643\u0646\u062F\u0631\u064A\u0629\u060C \u0645\u0635\u0631",
       intro: "\u0628\u0639\u0645\u0644 \u0625\u0639\u0644\u0627\u0646\u0627\u062A \u0648\u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0642\u0635\u064A\u0631\u0629 \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A\u060C \u0648\u0628\u0634\u063A\u0651\u0644 \u0642\u0646\u0627\u0629 \u0623\u0646\u064A\u0645\u064A\u0634\u0646 \u0639\u0644\u0649 \u064A\u0648\u062A\u064A\u0648\u0628 \u0628\u0646\u0641\u0633\u064A.",
       contact: "\u062A\u0648\u0627\u0635\u0644",
