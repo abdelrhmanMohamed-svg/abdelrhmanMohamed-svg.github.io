@@ -12554,7 +12554,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
-  var CV_URL = "https://files.catbox.moe/ijtvz3.pdf";
+  var CV_URL = "https://abdelrhmanmohamed-svg.github.io/cv.pdf";
   var drive = (id2) => `https://drive.google.com/file/d/${id2}/view`;
   var tinderFilm = "https://files.catbox.moe/4hdjkw.mp4";
   var films = {
