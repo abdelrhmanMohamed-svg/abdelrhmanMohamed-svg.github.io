@@ -13090,8 +13090,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "site-foot__linkLabel", children: cvRow.label }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(CvButton, { label: "PDF", variant: "plain" })
           ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "site-foot__closing", children: t.closing })
+        ] })
       ] })
     ] });
   }
